@@ -1,21 +1,21 @@
-# Hi, I'm Dillon (`EmperorMew`)
+# EmperorMew
 
-Founder & systems builder behind **[Voidly](https://voidly.ai)** — building post-quantum WireGuard VPN infrastructure, verifiable network assurance (`RFC 9334` attestation), and high-efficiency local AI systems on Apple Silicon / MLX.
+Building open-source tooling for **Apple Silicon MLX post-training stability**, **verifiable internet censorship telemetry**, and **privacy-first networking**.
+
+## Featured Open-Source Repositories
+
+### [`mlx-gram-drift`](https://github.com/EmperorMew/mlx-gram-drift)
+**Exact, memory-efficient Gram-matrix drift diagnostics for LoRA & MoE fine-tuning on Apple Silicon / MLX.**
+- Computes exact Frobenius & spectral Gram drift in `O(r²)` without ever materializing giant `d_out × d_in` dense matrices.
+- Helps diagnose silent catastrophic forgetting across attention vs. MoE expert bands on unified memory.
+- MIT licensed, strict `-W error` tested (`< 1e-10` vs dense `float64`).
+
+### [`voidly-verify`](https://github.com/EmperorMew/voidly-verify)
+**Zero-dependency Python CLI & library for live internet censorship, DPI midbox matching, and VPN gateway verification.**
+- Pure Python 3.10+ stdlib (zero external packages, zero API key required).
+- Inspects live rolling 7-day OONI censorship scores (130 countries), classifies 14 state & commercial DPI midboxes locally, checks 30-day circumvention reachability, verifies Sentinel HMAC-SHA256 webhooks in constant time, and builds tamper-evident SHA-256 observatory snapshots.
+- Powered by open telemetry from [Voidly Research](https://voidly.ai/censorship-index).
 
 ---
 
-### Featured Open-Source Projects
-
-- **[`mlx-gram-drift`](https://github.com/EmperorMew/mlx-gram-drift)** — Pure-CPU `< 2 MB` exact `O(E·r²)` LoRA Frobenius drift & bilinear merge forensics for 300B+ MoE and dense `.safetensors` adapters (MLX & PyTorch PEFT, zero GPU required).
-- **[`awesome-internet-freedom`](https://github.com/EmperorMew/awesome-internet-freedom)** — Curated tools, datasets, and research for internet freedom and censorship circumvention.
-
----
-
-### What I'm Building
-
-- **Voidly Secure VPN ([voidly.ai](https://voidly.ai))** — Post-quantum WireGuard VPN (`ML-KEM-1024` + `Classic McEliece` + `X25519`), live `RFC 9334` exit-node attestation, and global censorship telemetry.
-- **Local Apple Silicon AI Systems** — Zero-swap 300B+ MoE serving & continual post-training forensics on unified-memory Apple Silicon clusters.
-
----
-
-*Website:* [voidly.ai](https://voidly.ai)
+*More open-source security & ML infrastructure tools coming soon · [voidly.ai](https://voidly.ai/pricing?utm_source=github&utm_medium=profile&utm_campaign=emperormew#vpn)*
