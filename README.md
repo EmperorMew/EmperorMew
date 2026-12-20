@@ -11,10 +11,10 @@ Building open-source tooling for **Apple Silicon MLX post-training stability**, 
 - MIT licensed, strict `-W error` tested (`< 1e-10` vs dense `float64`).
 
 ### [`voidly-verify`](https://github.com/EmperorMew/voidly-verify)
-**Zero-dependency Python CLI & library for live internet censorship, DPI midbox matching, and VPN gateway verification.**
+**Zero-dependency Python CLI & library for Voidly's multi-source censorship observatory, DPI midbox matching, and VPN gateway verification.**
 - Pure Python 3.10+ stdlib (zero external packages, zero API key required).
-- Inspects live rolling 7-day OONI censorship scores (130 countries), classifies 14 state & commercial DPI midboxes locally, checks 30-day circumvention reachability, verifies Sentinel HMAC-SHA256 webhooks in constant time, and builds tamper-evident SHA-256 observatory snapshots.
-- Powered by open telemetry from [Voidly Research](https://voidly.ai/censorship-index).
+- Verifies Voidly's first-party & community probe network (`voidly_probes`) corroborated across 4 independent layers (`Voidly Probes`, OONI, CensoredPlanet, IODA), ISP/ASN measurement depth (`1,792+` networks), 14 local DPI midbox rules, 30-day circumvention reachability, Sentinel HMAC-SHA256 webhooks, and tamper-evident SHA-256 observatory snapshots.
+- Powered by [Voidly Observatory](https://voidly.ai/censorship-index).
 
 ---
 
