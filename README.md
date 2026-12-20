@@ -10,7 +10,7 @@ Building open-source tooling for **Apple Silicon MLX post-training stability**, 
 - Helps diagnose silent catastrophic forgetting across attention vs. MoE expert bands on unified memory.
 - MIT licensed, strict `-W error` tested (`< 1e-10` vs dense `float64`).
 
-### [`voidly-verify`](https://github.com/EmperorMew/voidly-verify)
+### [`voidly-verify`](https://github.com/voidly-ai/voidly-verify)
 **Zero-dependency Python CLI & library for Voidly's multi-source censorship observatory, DPI midbox matching, and VPN gateway verification.**
 - Pure Python 3.10+ stdlib (zero external packages, zero API key required).
 - Verifies Voidly's first-party & community probe network (`voidly_probes`) corroborated across 4 independent layers (`Voidly Probes`, OONI, CensoredPlanet, IODA), ISP/ASN measurement depth (`1,792+` networks), 14 local DPI midbox rules, 30-day circumvention reachability, Sentinel HMAC-SHA256 webhooks, and tamper-evident SHA-256 observatory snapshots.
